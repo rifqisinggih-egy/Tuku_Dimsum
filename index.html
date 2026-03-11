@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tuku Dimsum</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- font nya gais -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- animasi AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+      integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- navbar start -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light py-0"
+      style="background-color: #ebe4d9"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="img/logo.png" alt="logo" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav text-end">
+            <li class="nav-item px-3">
+              <a class="nav-link active fs-4" href="#home">Home</a>
+            </li>
+            <li class="nav-item px-3">
+              <a class="nav-link active fs-4" href="#menu">Menu</a>
+            </li>
+            <li class="nav-item px-3">
+              <a class="nav-link active fs-4" href="#contact">Lokasi</a>
+            </li>
+            <li class="nav-item px-3">
+              <a class="nav-link active fs-4" href="#contact">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- nav end -->
+
+    <!-- hero -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <div class="content">
+          <h1>BITE THE HAPPINESS</h1>
+          <p>
+            Kebahagiaan kecil dalam setiap gigitan dimsum hangat yang autentik.
+          </p>
+          <a href="#menu" class="cta">Let's Try It</a>
+        </div>
+
+        <div class="hero-img">
+          <img src="img/nobgbg.png" alt="Dimsum Hero" />
+        </div>
+      </div>
+
+      <!-- sosmed -->
+      <aside>
+        <div class="sosmed">
+          <ul>
+            <li>
+              <a href="https://wa.me/628992247100" target="_blank"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.instagram.com/tukudimsum__?igsh=cTFzazA1YTg1bXp0&utm_source=qr"
+                target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </li>
+            <li>
+              <a
+                href="https://www.facebook.com/share/1HEApjoF8R/?mibextid=wwXIfr"
+                target="_blank"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+    <!-- sosmed end -->
+
+    <!-- menu start  -->
+    <section id="menu" class="menu">
+      <h2>MENU</h2>
+      <div class="row row-cols-2 row-cols-md-3 g-4">
+        <div class="col" data-aos="fade-right" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img
+              src="img/dimsumMentai.jpeg"
+              class="menu-img-top"
+              alt="dimsum mentai"
+            />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Dimsum Mentai</h5>
+              <p class="menu-text">Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 1 -->
+        <div class="col" data-aos="fade-left" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img
+              src="img/dimsumBakar.jpeg"
+              class="menu-img-top"
+              alt="dimsum bakar"
+            />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Dimsum Bakar</h5>
+              <p class="menu-text">Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="col" data-aos="fade-right" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img src="img/pangsit.png" class="menu-img-top" alt="Pangsit" />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Pangsit Pedas</h5>
+              <p class="menu-text">Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="col" data-aos="fade-left" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img
+              src="img/mixKenatang.png"
+              class="menu-img-top"
+              alt="dimsum mix kentang"
+            />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Dimsum Mix Kentang</h5>
+              <p class="menu-text">Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 4 -->
+        <div class="col" data-aos="fade-right" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img
+              src="img/kuahkeju.png"
+              class="menu-img-top"
+              alt="dimsum kuah keju"
+            />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Dimsum kuah keju</h5>
+              <p class="menu-text">Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 5 -->
+        <div class="col" data-aos="fade-left" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img src="img/kuahcireng.jpeg" class="menu-img-top" alt="cireng" />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Cireng Kuah Keju</h5>
+              <p class="menu-text">Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 6 -->
+        <div class="col" data-aos="fade-right" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img
+              src="img/dimMIXall.png"
+              class="menu-img-top"
+              alt="dimsum mentai mix all"
+            />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Dimsum Mix Platter</h5>
+              <p class="menu-text">Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 7 -->
+        <div class="col" data-aos="fade-left" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img src="img/keju.png" class="menu-img-top" alt="dimsum keju" />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Dimsum Isi Keju</h5>
+              <p class="menu-text">Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 8 -->
+        <div class="col" data-aos="fade-left" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm">
+            <img src="img/ultah.png" class="menu-img-top" alt="dimsum ultah" />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold">Dimsum Birthday</h5>
+              <p class="menu-text">start from Idr 25.000</p>
+            </div>
+          </div>
+        </div>
+        <!-- 9 -->
+        <div class="col" data-aos="fade-up" data-aos-duration="1000">
+          <div class="card h-60 border-0 shadow-sm text-center">
+            <img src="img/menuAll.jpeg" class="menu-img-top" alt="All menu" />
+            <div class="menu-body">
+              <h5 class="menu-title fw-bold mb-3">Semua Menu</h5>
+              <a
+                href="pdf/menu_Dimsum.pdf"
+                target="_blank"
+                class="btn btn-primary btn-sm"
+                >Klik Detail</a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- 10 -->
+      </div>
+    </section>
+    <!-- menu end -->
+
+    <!-- contact start -->
+    <section id="contact" class="contact">
+      <h2>Kontak Kami</h2>
+      <div class="row" data-aos="zoom-out" data-aos-duration="1000">
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247.3095348669025!2d112.7583071434087!3d-7.359215138681651!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7e50011562273%3A0xee05079b5f2b9a7c!2sTuku%20Dimsum!5e0!3m2!1sen!2sid!4v1772860789563!5m2!1sen!2sid"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <form id="contact-form" action="">
+          <div
+            class="input-group"
+            data-aos="fade-down"
+            data-aos-duration="1000"
+          >
+            <input type="text" placeholder="Name" required id="nama-user" />
+          </div>
+          <div class="input-group" data-aos="fade-up" data-aos-duration="1000">
+            <input type="email" placeholder="Mail" required id="email-user" />
+          </div>
+          <button
+            type="submit"
+            class="btn"
+            data-aos="zoom-out"
+            data-aos-duration="300"
+          >
+            Submit
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- contact end -->
+
+    <!-- footer start -->
+    <footer>
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="credit">
+        <p>
+          Created by
+          <a
+            href="https://rifqisinggih-egy.github.io/Portofolio-Rifqi/"
+            target="_blank"
+            >Rifqi Singgih</a
+          >. | &copy; 2026
+        </p>
+      </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- AOS animasi -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+      });
+    </script>
+
+    <!-- JS botstrap -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- my JS gue -->
+    <script src="script.js"></script>
+  </body>
+</html>

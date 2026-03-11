@@ -1,0 +1,362 @@
+:root {
+  --primary: #866641;
+  --bg: #ebe4d9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "quicksand", sans-serif;
+  background: var(--primary);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* navbar start */
+
+.navbar-brand img {
+  height: 85px; /* Ukuran yang pas: nggak kekecilan, nggak kegedean */
+  width: auto;
+  padding: 5px 0;
+}
+
+/* Karena logonya melayang, kita kasih jarak di sebelah kiri menu 
+agar menu tidak tertutup logo */
+.navbar-nav {
+  margin-left: 120px;
+}
+
+/* Mengatur semua link di navbar */
+.navbar-nav .nav-link {
+  font-family:
+    "bebas neue",
+    sans serif;
+  letter-spacing: 1px;
+  transition: 0.3s; /* Biar efeknya halus, gak kaget */
+  color: #000000 !important; /* Warna default */
+}
+
+/* Efek saat kursor nempel (Hover) */
+.navbar-nav .nav-link:hover {
+  color: #27298b !important; /* Berubah jadi biru khas Bootstrap */
+  transform: translateY(-2px); /* Efek sedikit naik ke atas */
+}
+
+/* hero start */
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  padding: 6rem 7%;
+  position: relative;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 2rem;
+}
+
+/* TEXT */
+.hero .content {
+  max-width: 40rem;
+  flex: 1;
+  max-width: 500px;
+}
+
+.hero .content h1 {
+  font-size: 4rem;
+  font-family: "Bebas Neue", sans-serif;
+  color: var(--bg);
+  line-height: 1.2;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.hero .content p {
+  font-size: 1.3rem;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.hero .cta {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background: var(--bg);
+  color: black;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+/* IMAGE */
+.hero-img img {
+  width: 100%;
+  max-width: 900px;
+  filter: drop-shadow(5px 10px 10px rgba(0, 0, 0, 0.3));
+  transform: scale(1.1);
+}
+.hero-img {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+}
+/* hero end */
+
+/* sosmed start */
+.hero aside {
+  position: fixed;
+  right: 0;
+  top: 83%;
+  transform: translateY(-50%); /* Penyeimbang agar benar-benar center */
+  z-index: 9999; /* Pastikan di atas elemen apapun */
+}
+
+.hero aside .sosmed ul {
+  padding: 1.2rem 0.8rem;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  margin: auto;
+  background-color: transparent;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.hero aside .sosmed li {
+  list-style-type: none;
+}
+
+.hero aside .sosmed li a {
+  text-decoration: none;
+}
+
+.sosmed i {
+  color: rgb(223, 21, 21);
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+
+.sosmed i:hover {
+  transform: scale(1.2);
+  color: rgb(255, 255, 255);
+}
+
+/* menu start */
+
+.menu,
+.contact {
+  padding: 8rem 7% 1.4rem;
+  background-color: var(--bg);
+}
+
+.menu h2,
+.contact h2 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  color: rgb(0, 0, 0);
+  font-weight: 300;
+}
+
+.menu-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5%;
+}
+
+.menu .col .card {
+  border-radius: 5%;
+}
+
+.menu-body {
+  padding: 1rem;
+}
+
+/* contact start */
+.contact .row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 3rem;
+  background-color: var(--primary);
+  gap: 1.5rem;
+  max-width: 60rem; /* Sesuaikan angka ini (misal 50rem atau 60rem) untuk mengecilkan */
+  margin-inline: auto; /* Agar tetap di tengah layar */
+  border-radius: 2.5rem;
+  overflow: hidden;
+}
+
+.contact .row .map {
+  flex: 1 1 25rem;
+  height: 22rem;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg);
+}
+
+.contact .row .map iframe {
+  width: 100%;
+  height: 100%;
+  border-radius: none;
+}
+
+.contact .row form {
+  flex: 1 1 25rem;
+  padding: 2rem 3rem;
+}
+
+.contact p {
+  text-align: center;
+  font-weight: 100;
+  font-size: 1.4rem;
+  max-width: 30rem;
+  mix-blend-mode: difference;
+  margin: auto;
+}
+
+.contact .row .input-group {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1rem;
+  background-color: #ffffff;
+  border: 2px solid var(--primary);
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+}
+
+.contact .row .input-group i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem; /* lebar tetap untuk ikon */
+  text-align: center;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.contact .row form .input-group input {
+  flex: 1; /* Mengambil sisa ruang yang ada */
+  padding: 0.6rem 0rem; /* Padding atas-bawah harus sama */
+  font-size: 1rem;
+  background: none;
+  border: none;
+  outline: none;
+  color: #2b2525;
+  /* Reset line-height agar teks input tidak melayang */
+  line-height: 1.2;
+}
+
+.contact .row form .btn {
+  margin-top: 2rem;
+  display: block;
+  margin-inline: auto;
+  padding: 0.5rem 2rem;
+  font-size: 1.2rem;
+  color: rgb(0, 0, 0);
+  background-color: var(--bg);
+  box-shadow: 1rem;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.contact .row form .btn:hover,
+.btn:active {
+  /* 1. Menggeser tombol sedikit ke bawah (Down) */
+  transform: translateY(3px);
+  /* 2. Mengubah bayangan menjadi lebih kecil dan menyebar, 
+       memberi kesan bahwa tombol menempel ke permukaan (Shadow Datar) */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  background-color: #e0e0e0; /* Sedikit efek warna saat ditekan */
+}
+/* contact end */
+
+/* footer start */
+footer {
+  background-color: var(--primary);
+  text-align: center;
+  padding: 1rem 0;
+
+  font-size: 1.3rem;
+}
+
+footer .links a:hover,
+footer .credit a:hover {
+  color: black;
+}
+
+footer .links {
+  margin-bottom: 1.4rem;
+}
+
+footer .links a {
+  padding: 0.7rem 1rem;
+  color: var(--bg);
+  text-decoration: none;
+}
+
+footer .credit {
+  font-size: 1rem;
+  color: var(--bg);
+}
+
+footer .credit a {
+  color: rgb(219, 59, 59);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* footer end */
+
+/* Responsif untuk Tablet & HP */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img {
+    margin-top: 2rem;
+  }
+
+  .hero-img img {
+    max-width: 500px;
+    transform: none;
+  }
+
+  .hero .content h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Memperbaiki posisi aside (sosmed) agar tidak menabrak konten di layar kecil */
+@media (max-width: 480px) {
+  .hero .content aside {
+    top: auto;
+    bottom: 20px;
+    right: 10px;
+    transform: none;
+  }
+}
